@@ -14,5 +14,19 @@
         }
       ]
     }
-  ]
+  ],
+  "project": {
+    "app/_layout.tsx": "export default function Layout() { return null; }\n",
+    "app/index.tsx": "export default function Home() {\n  return <Text style={styles.title}>Expo home screen</Text>;\n}\n",
+    "app.json": "{ \"expo\": { \"name\": \"acme\" } }\n",
+    "assets/images/icon.png": "png\n",
+    "components/ThemedButton.tsx": "export function ThemedButton() {\n  return <Pressable><Text>Expo themed button</Text></Pressable>;\n}\n",
+    "package.json": "{\n  \"name\": \"fixture\",\n  \"private\": true,\n  \"dependencies\": {\n    \"expo\": \"~52.0.0\",\n    \"react-native\": \"0.76.0\",\n    \"react-native-web\": \"~0.19.0\",\n    \"react\": \"18.3.1\"\n  },\n  \"devDependencies\": {}\n}\n"
+  },
+  "production": {
+    "dist/index.html": "<div id=\"root\"></div>\n"
+  },
+  "rendered": {
+    "index.html": "<div><div id=\"title\" dir=\"auto\">Expo home screen</div><div role=\"button\"><div id=\"btn\" dir=\"auto\">Expo themed button</div></div></div>\n"
+  }
 }
